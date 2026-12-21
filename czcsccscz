@@ -1,0 +1,13 @@
+[1mdiff --git a/src/App.css b/src/App.css[m
+[1mindex 6ff9fec..ad299c5 100644[m
+[1m--- a/src/App.css[m
+[1m+++ b/src/App.css[m
+[36m@@ -13,7 +13,7 @@[m [mbody {[m
+ }[m
+ [m
+ .app {[m
+[31m-    padding: 10px;[m
+[32m+[m[32m    padding: 12px;[m
+ [m
+ }[m
+ [m
